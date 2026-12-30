@@ -60,7 +60,9 @@ flowchart LR
 | **Database** | Neon Serverless PostgreSQL (`pg`) | **SaaS** (Managed Serverless DB) | Persistent JSONB storage for scenarios with built-in PgBouncer pooling and scale-to-zero free tier |
 | **Source Control & CI** | GitHub | **SaaS** | Version control, commit SHA injection (`VERCEL_GIT_COMMIT_SHA`), and automated preview deployments |
 
-> **Diagram placeholder:** Replace this note with your exported PNG/PDF architecture diagram before final submission, e.g. `![CloudWise Architecture](docs/architecture.png)`.
+![CloudWise Technical Architecture](docs/architecture.png)
+
+Downloadable vector PDF: [docs/architecture.pdf](docs/architecture.pdf)
 
 ---
 
